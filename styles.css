@@ -1,0 +1,64 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-weight: 400;
+    font-style: normal;
+}
+
+:root {
+    --background: #E7E7E7;
+    --text-primary: #080808;
+    --text-secondary: #888888;
+    --text-tertiary: #AFAFAF;
+}
+
+@font-face {
+    font-family: "Voyager";
+    src: url('Voyager-Regular.otf') format('opentype');
+}
+
+body {
+    background-color: var(--background);
+    height: 100vh;
+}
+
+.serif {
+    font-family: "Voyager", "Times New Roman", serif;
+    color: var(--text-primary);
+}
+
+.center {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    padding: 2rem;
+    width: 100%;
+}
+
+.proposal {
+    font-size: 6.75rem;
+    color: var(--text-primary);
+    line-height: 85%;
+    padding-bottom: 5rem;
+    display: block;
+}
+
+.small-caps {
+    letter-spacing: 10%;
+    font-size: 3rem;
+}
+
+
+/* @media(max-width: 800px) {
+
+
+    .proposal {
+        font-size: 3rem;
+    }
+
+} */
