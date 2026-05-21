@@ -43,7 +43,7 @@ body {
 .proposal {
     font-size: 6.75rem;
     color: var(--text-primary);
-    line-height: 85%;
+    line-height: 90%;
     padding-bottom: 5rem;
     display: block;
 }
